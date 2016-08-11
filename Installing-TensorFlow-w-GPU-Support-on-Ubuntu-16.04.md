@@ -2,15 +2,6 @@
 The instructions in this section will help new developers get their Ubuntu 16.04 environment properly setup.
 #### Install CUDA:
 
-**_Install the NVidia 367.35 Driver_**
-
-```
-$] sudo add-apt-repository ppa:graphics-drivers/ppa
-$] sudo apt-get update && sudo apt-get install -y nvidia-367
-```
-
-Then reboot :)
-
 **_Download the CUDA SDK from NVidia_**
 
 Navigate to the [CUDA SDK Download page](https://developer.nvidia.com/cuda-toolkit) and click download under CUDA Tookit 8 RC. Once you login click on Linux -> x86_64 -> Ubuntu -> 16.04 -> deb (local)
@@ -19,16 +10,23 @@ Navigate to the [CUDA SDK Download page](https://developer.nvidia.com/cuda-toolk
 
 **_Install the CUDA SDK_**
 
-Run the following commands and follow the prompts.
-
 ```
 $] cd path/to/downloads
-$] chmod +x cuda-8.0.27*
-$] sudo ./cuda_8.0.27_linux.run
-$] sudo ./cuda_8.0.27.1_linux.run
+$] sudo dpkg -i cuda-repo-ubuntu1604-8-0-rc_8.0.27-1_amd64.deb
+$] sudo apt-get update && sudo apt-get install -y cuda
+$] sudo dpkg -i cuda-misc-headers-8-0_8.0.27.1-1_amd64.deb
 ```
 
-**Do Not Install The Driver When Prompted**
+**_Install the NVidia 367.35 Driver_**
+
+Navigate to [Driver Download Page](http://www.geforce.com/drivers/results/105343) and download the driver.
+
+```
+$] sudo add-apt-repository ppa:graphics-drivers/ppa
+$] sudo apt-get update && sudo apt-get install -y nvidia-367
+```
+
+Then reboot :)
 
 **_Install CuDNN_**
 
