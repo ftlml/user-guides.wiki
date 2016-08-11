@@ -20,7 +20,7 @@ _Make Sure To Download Both The Base Installer And Patch 1_
 
 **_Install the CUDA SDK_**
 
-_Do NOT INSTALL the driver when prompted!_ and _Create a symbolic link to cuda_.
+_Do NOT INSTALL the driver and Create a symbolic link when prompted!
 
 ```
 $] cd ~/Downloads
