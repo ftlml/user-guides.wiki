@@ -9,19 +9,26 @@ $] sudo add-apt-repository ppa:graphics-drivers/ppa
 $] sudo apt-get update && sudo apt-get install -y nvidia-367
 ```
 
+Then reboot :)
+
 **_Download the CUDA SDK from NVidia_**
 
-Navigate to the [CUDA SDK Download page](https://developer.nvidia.com/cuda-toolkit) and click download under CUDA Tookit 8 RC. Once you login click on Linux -> x86_64 -> Ubuntu -> 16.04 -> runfile (local)
+Navigate to the [CUDA SDK Download page](https://developer.nvidia.com/cuda-toolkit) and click download under CUDA Tookit 8 RC. Once you login click on Linux -> x86_64 -> Ubuntu -> 16.04 -> deb (local)
 
-**Make sure to download both the Base Installer and Patch 1**
+**Make Sure To Download Both The Base Installer And Patch 1**
 
 **_Install the CUDA SDK_**
 
+Run the following commands and follow the prompts.
+
 ```
-$] sudo dpkg -i cuda-repo-ubuntu1404-7-5-local_7.5-18_amd64.deb
-$] sudo apt-get install -f
-$] sudo apt-get update && sudo apt-get install -y cuda
+$] cd path/to/downloads
+$] chmod +x cuda-8.0.27*
+$] sudo ./cuda_8.0.27_linux.run
+$] sudo ./cuda_8.0.27.1_linux.run
 ```
+
+**Do Not Install The Driver When Prompted**
 
 **_Install CuDNN_**
 
