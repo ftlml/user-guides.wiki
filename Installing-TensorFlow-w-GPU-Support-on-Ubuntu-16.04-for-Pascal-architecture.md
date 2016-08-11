@@ -47,7 +47,7 @@ $] sudo ldconfig
 
 **_Post Install Configuration_**
 
-Open `~/.profile` with your favorite editor and append the following BASH snippet to the end of the file.
+Open `~/.bashrc` with your favorite editor and append the following BASH snippet to the end of the file.
 
 ```bash
 # set cuda paths.
