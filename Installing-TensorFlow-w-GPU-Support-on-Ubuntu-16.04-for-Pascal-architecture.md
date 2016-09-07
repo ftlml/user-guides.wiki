@@ -58,8 +58,4 @@ if [ -d "/usr/local/cuda" ] ; then
 fi
 ```
 
-**_Install TensorFlow_**
-```
-$] sudo pip install --upgrade https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow-0.10.0rc0-cp27-none-linux_x86_64.whl
-$] python -m tensorflow.models.image.mnist.convolutional
-```
+**_[Install TensorFlow](https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html#installing-from-sources)_**
