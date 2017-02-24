@@ -40,8 +40,8 @@ Navigate to the [CuDNN Download page](https://developer.nvidia.com/cudnn) and cl
 ```
 $] cd ~/Downloads
 $] tar -xzvf cudnn-8.0-linux-x64-v5.1.tgz
-$] sudo cp cuda/include/* /usr/local/cuda/include/
-$] sudo cp cuda/lib64/* /usr/local/cuda/lib64
+$] sudo cp -P cuda/include/* /usr/local/cuda/include/
+$] sudo cp -P cuda/lib64/* /usr/local/cuda/lib64
 $] sudo ldconfig
 ```
 
