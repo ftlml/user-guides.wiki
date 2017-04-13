@@ -2,12 +2,12 @@
 The instructions in this section will help new developers get their Ubuntu 16.04 environment properly setup.
 #### Install CUDA:
 
-**_Install the NVidia 367.35 Driver_**
+**_Install the NVidia 375.39 Driver_**
 
 ```
 $] sudo add-apt-repository ppa:graphics-drivers/ppa
 $] sudo apt-get update
-$] sudo apt-get install nvidia-367
+$] sudo apt-get install nvidia-375
 ```
 
 Then reboot :)
